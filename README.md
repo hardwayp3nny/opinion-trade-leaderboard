@@ -18,16 +18,52 @@
 
 ## 使用方法
 
-### 1. 启动本地服务器
+### 本地开发
+
+#### 1. 启动本地服务器
 
 ```bash
 cd /path/to/opiniondashboard
 python3 -m http.server 3000
 ```
 
-### 2. 打开浏览器
+#### 2. 打开浏览器
 
 访问 `http://localhost:3000/leaderboard.html`
+
+### 部署到 GitHub Pages
+
+#### 快速部署（推荐）
+
+1. **在 GitHub 上创建仓库**
+   - 访问 [GitHub.com](https://github.com) 并创建新仓库
+   - 仓库名建议：`opinion-trade-leaderboard`
+
+2. **运行部署脚本**
+   ```bash
+   ./deploy.sh YOUR_GITHUB_USERNAME
+   ```
+   例如：
+   ```bash
+   ./deploy.sh johndoe
+   ```
+
+3. **启用 GitHub Pages**
+   - 访问你的仓库页面
+   - 点击 **Settings** > **Pages**
+   - 选择 **"Deploy from a branch"**
+   - 选择分支 **master** 和文件夹 **/(root)**
+   - 点击 **Save**
+
+4. **访问你的网站**
+   部署完成后，网站将在以下地址可用：
+   ```
+   https://YOUR_USERNAME.github.io/opinion-trade-leaderboard/leaderboard.html
+   ```
+
+#### 手动部署
+
+如果自动脚本有问题，请参考 `GITHUB_SETUP.md` 中的详细手动部署指南。
 
 ### 3. 交互操作
 
